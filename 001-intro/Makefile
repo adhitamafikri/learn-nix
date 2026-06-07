@@ -1,5 +1,5 @@
 .PHONY: run-reproducible-command
 run-reproducible-command:
-	@echo "Running script ./reproducible-command.sh"
-	@chmod +x ./reproducible-commands.sh
-	@./reproducible-commands.sh
+	@echo "Running script ./nixpkgs-releases.sh"
+	@chmod +x ./nixpkgs-releases.sh
+	@./nixpkgs-releases.sh
